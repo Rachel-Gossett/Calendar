@@ -1,0 +1,124 @@
+<HTML>
+<HEAD>
+    <META NAME="GENERATOR" Content="Microsoft Visual Studio">
+    <TITLE></TITLE>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</HEAD>
+<BODY>
+    <h1>Keep in Mind</h1>
+
+    <div id="main-body">
+        <!--Task Box-->
+        <div class="box" id="task-box">
+
+            <h2>To Do</h2>
+
+            <div class="tasks"></div>
+            <div class="btn" id="task-btn"><button id="add-task">Add More</button></div>
+
+            <!--Add new tasks menu-->
+            <div id="addTasks-menu" class="item-input">
+                <h3>Enter New Task</h3>
+                <input type="text" id="tasks-input" placeholder="eg., Workout">
+                <div class="input-buttons">
+                    <button id="submitTask">Add</button>
+                    <button id="cancelTask">Cancel</button>
+                    <button id="openTaskDate">Date</button>
+                </div>
+                <div id="taskDate-menu" class="date-input">
+                    <h3>Input Frequency</h3>
+                    <div class="date-input">
+                        <label for="taskDateBtn">Date</label>
+                        <input type="date" id="taskDateBtn" name="taskDateBtn">
+
+                        <label for="taskTime">Time</label>
+                        <input type="time" id="taskTime" name="taskTime">
+
+                        <label for="frequency">How Often</label>
+                        <select id="taskFrequency" name="taskFrequency">
+                            <option value="na">N/A</option>
+                            <option value="daily">Daily</option>
+                            <option value="10-days">Every 10 Days</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--Calendar-->
+        <div class="calendar">
+
+            <div class="header">
+                <button id="prevBtn">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="monthYear" id="monthYear"></div>
+                <button id="nextBtn">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="days">
+                <div class="day">Mon</div>
+                <div class="day">Tues</div>
+                <div class="day">Wed</div>
+                <div class="day">Thurs</div>
+                <div class="day">Fri</div>
+                <div class="day">Sat</div>
+                <div class="day">Sun</div>
+            </div>
+
+            <div id="dates"></div>
+
+        </div>
+
+        <!--Events Box-->
+        <div class="box" id="events-box">
+
+            <h2>Upcoming Events</h2>
+
+            <div class="events"></div>
+            <div class="btn" id="event-btn"><button id="add-event">Add More</button></div>
+
+            <!--Add new tasks menu-->
+            <div id="addEvents-menu" class="item-input">
+                <h3>Enter New Event</h3>
+                <input type="text" id="event-input" placeholder="eg., Coffee Date">
+                <div class="input-buttons">
+                    <button id="submitEvent">Add</button>
+                    <button id="cancelEvent">Cancel</button>
+                    <button id="openEventDate">Date</button>
+                </div>
+                <div id="eventDate-menu" class="date-input">
+                    <h3>Input Frequency</h3>
+                    <div class="date-input">
+                        <label for="eventDateBtn">Date</label>
+                        <input type="date" id="eventDateBtn" name="eventDateBtn">
+
+                        <label for="eventTime">Time</label>
+                        <input type="time" id="eventTime" name="eventTime">
+
+                        <label for="frequency">How Often</label>
+                        <select id="eventFrequency" name="eventFrequency">
+                            <option value="na">N/A</option>
+                            <option value="daily">Daily</option>
+                            <option value="10-days">Every 10 Days</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <script src="calendar.js"></script>
+        <script src="task-box.js"></script>
+        <script src="event-box.js"></script>
+</BODY>
+</HTML>

@@ -1,0 +1,246 @@
+
+@keyframes color-change{
+    0% {color: lightpink;}
+    50% {color: green;}
+    100% {color: lightpink;}
+}
+
+body {
+    background-image: url("task-website-background.png");
+    background-size: cover;
+}
+
+#main-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    font-size: 100px;
+    color: green;
+}
+
+h1:hover {
+    animation: color-change 1s infinite;
+}
+
+/*Task and Event Boxes*/
+h2 {
+    color: lightpink;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    
+    gap: 10px;
+
+    background-color: green;
+    width: 300px;
+    height: 550px;
+    padding: 10px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.btn {
+    padding: 20px;
+}
+
+.tasks:empty,
+.events:empty {
+    display: none;
+}
+
+.tasks,
+.events {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* space between tasks */
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.task-item,
+.event-item {
+    background-color: lightpink;
+    color: green;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.task-title,
+.event-title {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/*Pop up menu to add new items*/
+
+#addTasks-menu,
+#addEvents-menu {
+    display: none;
+}
+
+
+.item-input,
+.event-input {
+    background-color: lightpink;
+    width: 250px;
+    text-align: center;
+}
+
+h3 {
+    color: green;
+}
+
+button {
+    background-color: green;
+    color: lightpink;
+}
+
+/*Styling for the date menu*/
+
+#taskDate-menu,
+#eventDate-menu {
+    display: none;
+}
+
+label {
+    color: green;
+    background-color: lightpink;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+/*Calendar*/
+
+.calendar{
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+    max-height: 600px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 10px;
+    background: green;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.monthYear{
+    text-align: center;
+    font-weight: 600;
+    font-size: 25px;
+    width: 150px;
+
+    color: lightpink;
+}
+
+.header button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: green;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+}
+
+.day {
+    text-align: center;
+    padding: 5px;
+    color: lightpink;
+    font-weight: 500;
+}
+
+.dates {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+   
+    
+}
+
+.date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: center;
+    padding: 20px;
+    
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 10px;
+    border: 2px solid lightpink;
+    width: 40px;
+    height: 40px;
+    transition: 0.2s;
+    color: lightpink;
+    overflow: auto;
+    
+}
+
+.day-item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: lightpink;
+    color: green;
+    font-size: 12px;
+    height: auto;
+    width: auto;
+}
+
+
+.days,
+#dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.date:hover,
+.date.active{
+    background: lightpink;
+    color: green;
+}
+
+.date.inactive {
+    color: darkolivegreen;
+}
+
+.date.inactive.hover{
+    color: green;
+}
